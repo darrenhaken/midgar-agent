@@ -1,0 +1,20 @@
+.DS_Store
+.env
+*.env
+secrets.*
+build/
+CLAUDE.local.md
+
+# Hermes profile runtime & user data (in case a profile dir is used live)
+hermes/profiles/*/auth.json
+hermes/profiles/*/memories/
+hermes/profiles/*/sessions/
+hermes/profiles/*/state.db*
+hermes/profiles/*/logs/
+hermes/profiles/*/workspace/
+hermes/profiles/*/plans/
+hermes/profiles/*/home/
+hermes/profiles/*/*_cache/
+hermes/profiles/*/local/
+hermes/profiles/*/cron/*
+!hermes/profiles/*/cron/jobs.json

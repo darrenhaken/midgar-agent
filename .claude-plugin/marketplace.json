@@ -1,0 +1,22 @@
+{
+  "name": "midgar",
+  "owner": { "name": "Darren Haken" },
+  "metadata": {
+    "description": "Darren's personal agent suite: skills, agents and instructions for Claude and Hermes.",
+    "version": "0.2.0"
+  },
+  "plugins": [
+    {
+      "name": "core",
+      "source": "./plugins/core",
+      "description": "Portable skills (agentskills.io spec). Works in claude.ai chat, Cowork, Claude Code, Hermes, Codex.",
+      "version": "0.2.0"
+    },
+    {
+      "name": "claude-code",
+      "source": "./plugins/claude-code",
+      "description": "Claude Code / Cowork-only extras: subagents, hooks, skills using Claude-only frontmatter.",
+      "version": "0.1.0"
+    }
+  ]
+}

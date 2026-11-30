@@ -1,0 +1,9 @@
+name: research
+version: 0.1.0
+description: "Research analyst: cited briefs, comparisons and summaries"
+author: "Darren Haken"
+license: "Proprietary"
+# env_requires:
+#   - name: SOME_API_KEY
+#     description: "..."
+#     required: true

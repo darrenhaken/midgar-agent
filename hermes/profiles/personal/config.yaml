@@ -1,0 +1,6 @@
+# Profile config. Set model/provider with `<profile> setup` (Hermes preserves
+# config.yaml on update unless you pass --force-config).
+skills:
+  external_dirs:
+    - ${MIDGAR_AGENT}/plugins/core/skills   # shared portable skills, single copy
+  write_approval: true

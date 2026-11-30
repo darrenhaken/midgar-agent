@@ -1,0 +1,16 @@
+{
+  "_comment": "Canonical MCP server list. Use ${VAR} references only; never put secret values here.",
+  "servers": {
+    "example-remote": {
+      "enabled": false,
+      "url": "https://example.com/mcp",
+      "headers": { "Authorization": "Bearer ${EXAMPLE_API_KEY}" }
+    },
+    "example-stdio": {
+      "enabled": false,
+      "command": "npx",
+      "args": ["-y", "some-mcp-server"],
+      "env": { "SOME_TOKEN": "${SOME_TOKEN}" }
+    }
+  }
+}

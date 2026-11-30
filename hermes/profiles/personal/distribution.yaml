@@ -1,0 +1,9 @@
+name: personal
+version: 0.1.0
+description: "Personal life admin: home projects, finances, purchases, planning"
+author: "Darren Haken"
+license: "Proprietary"
+# env_requires:
+#   - name: SOME_API_KEY
+#     description: "..."
+#     required: true

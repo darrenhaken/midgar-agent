@@ -1,0 +1,6 @@
+{
+  "name": "core",
+  "version": "0.2.0",
+  "description": "Portable skills (agentskills.io spec).",
+  "author": { "name": "Darren Haken" }
+}

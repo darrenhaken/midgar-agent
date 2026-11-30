@@ -1,0 +1,6 @@
+# Profile config. Set model/provider with `kraken setup`.
+# Check Kraken's AI/data policy before choosing a provider or connecting work systems.
+skills:
+  external_dirs:
+    - ${MIDGAR_AGENT}/plugins/core/skills   # shared portable skills
+  write_approval: true
